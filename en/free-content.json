@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.20-en.2",
+  "version": "2026.11.28-en.1",
   "language": "en",
-  "sourceVersion": "2026.11.20-free.2",
+  "sourceVersion": "2026.11.28-free.1",
   "entries": [
     {
       "id": "INF-05-07",
@@ -4125,6 +4125,19 @@
       ],
       "pack": "packs/understand-problem-to-action.md",
       "language": "zh-TW"
+    },
+    {
+      "id": "audit-google-search-ranking",
+      "name": "Google Search Ranking Audit",
+      "description": "Audit Google Search eligibility, content quality, page experience, spam policies and AI search eligibility with evidence and acceptance criteria",
+      "source": "supplements/audit-google-search-ranking/SKILL.md",
+      "references": [
+        "supplements/audit-google-search-ranking/references/checklist.md",
+        "supplements/audit-google-search-ranking/references/spam-policy.md",
+        "supplements/audit-google-search-ranking/references/ranking-changes.md"
+      ],
+      "pack": "packs/audit-google-search-ranking.md",
+      "language": "en"
     }
   ]
 }

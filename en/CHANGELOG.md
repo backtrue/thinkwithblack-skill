@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.11.28-en.1
+
+- Add the English Google Search Ranking Audit supplement and its three references while preserving all 365 core methods and rebuilding the complete bilingual downloads
+
 ## 2026.11.20-en.2
 
 - Reframe the README around an AI business partner for product owners deciding what to do next, with cross-market experience and usable outputs

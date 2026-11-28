@@ -6,7 +6,7 @@ English · [繁體中文](https://github.com/backtrue/thinkwithblack-skill/blob/
 
 **Have a product but unsure what to do next? Work with an AI business partner built on hands-on marketing experience across markets to choose your next step and get it done**
 
-365 free marketing methods + 6 supplemental tools
+365 free marketing methods + 7 supplemental tools
 
 **[Download the full materials package](https://github.com/backtrue/thinkwithblack-skill/releases/latest)** · [Start your first conversation with your product](#start-your-first-task-in-three-steps)
 
@@ -141,12 +141,12 @@ These roles, specialties, and teaching records are listed on the [Shumai Institu
 
 After downloading the free package, you can begin with “I have this product, and I do not know my next step.” The quick-start guide walks you through uploading the index, your product data, and a method pack so you can start with one task right in front of you
 
-Current English edition `2026.11.20-en.2`, based on Chinese version `2026.11.20-free.2`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 6 supplemental tools:
+Current English edition `2026.11.28-en.1`, based on Chinese version `2026.11.28-free.1`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 7 supplemental tools:
 
 | What is in the download | What you can do with it |
 |---|---|
 | [Method index INDEX.md](INDEX.md) | Give it to the AI to match your problem to the method you need today |
-| `packs/` | 365 complete core methods and 6 supplemental tools; upload the specific pack the AI selects |
+| `packs/` | 365 complete core methods and 7 supplemental tools; upload the specific pack the AI selects |
 | [Quick-start guide START_HERE.md](START_HERE.md) | Check how to run your first task, ask follow-ups, switch topics, and handle attachments |
 | [Practice data examples/](examples/README.md) | Practice with fictional data for product facts, costs, repeat purchases, and membership rules |
 | [Brand context template](context/MARKETING_CONTEXT.template.md) | Keep reusable background information for a brand you work on regularly |
@@ -261,9 +261,9 @@ The public scope is managed by [free-content.json](free-content.json); see [RELE
 
 ## Recently added Skills and method updates
 
-Updated: 2026-11-20. The current English edition is `2026.11.20-en.2`, based on Chinese version `2026.11.20-free.2`, containing **365 core methods and 6 supplemental tools**; see [catalog.json](catalog.json) for the complete list
+Updated: 2026-11-28. The current English edition is `2026.11.28-en.1`, based on Chinese version `2026.11.28-free.1`, containing **365 core methods and 7 supplemental tools**; see [catalog.json](catalog.json) for the complete list
 
-When you already have an article, an ad image, or an operating question to investigate, pick the matching supplemental tool below and upload your draft, image, or report with the method pack. Five of these tools were added after October 25, and the existing Traditional Chinese editing tool was updated over the same period
+When you already have an article, an ad image, or an operating question to investigate, pick the matching supplemental tool below and upload your draft, image, or report with the method pack. Six of these tools were added after October 25, and the existing Traditional Chinese editing tool was updated over the same period
 
 | Added or updated | Supplemental Skill | Work you can complete |
 |---|---|---|
@@ -272,9 +272,10 @@ When you already have an article, an ad image, or an operating question to inves
 | Added 11/2 | [Natural English writing and editing](packs/speak-human-en.md) | Improve the structure and voice of English articles, posts, or translations while preserving the author's point of view, numbers, sources, and strength of evidence |
 | Added 11/2 | [Black Meta ad setup](packs/black-meta-ad-setting.md) | Follow an eight-step workflow to verify the brief, account, creatives, safe zones, audiences, and placements, then complete upload, read-back verification, and authorized activation |
 | Added 11/18 | [Problem understanding and action planning](packs/understand-problem-to-action.md) | Verify data from the original question and connect component changes to business impact, concrete actions, and acceptance criteria |
+| Added 11/28 | [Google Search Ranking Audit](packs/audit-google-search-ranking.md) | Review specified pages or drafts using Google guidance, with evidence, revisions and acceptance criteria; English source |
 | Existing tool, updated 11/8 | [Traditional Chinese writing and editing](packs/speak-human-tw.md) | Preserve the author's tone, background, and explanations while adjusting wording, paragraphs, and rhythm to state facts, conditions, and actions in direct, affirmative prose |
 
-After downloading the package, upload the linked `packs/*.md` file alongside your material for the task. Supplemental packs retain their source languages: English for `speak-human-en` and Traditional Chinese for the other five tools. Image production pairs with an available image-editing tool, and account operations use an authorized connection. New Meta ads are saved in a paused state first, with activation and budget adjustments carried out according to your authorization for the task
+After downloading the package, upload the linked `packs/*.md` file alongside your material for the task. Supplemental packs retain their source languages: English for `speak-human-en` and `audit-google-search-ranking`, and Traditional Chinese for the other five tools. Image production pairs with an available image-editing tool, and account operations use an authorized connection. New Meta ads are saved in a paused state first, with activation and budget adjustments carried out according to your authorization for the task
 
 ### Recent updates to existing methods
 

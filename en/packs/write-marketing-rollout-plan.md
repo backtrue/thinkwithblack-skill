@@ -1,6 +1,6 @@
 # write-marketing-rollout-plan | Written Marketing Strategy and Rollout — method pack
 
-Materials version: 2026.11.20-en.2
+Materials version: 2026.11.28-en.1
 
 <a id="common-rules"></a>
 
