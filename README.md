@@ -275,6 +275,18 @@ GitHub 與 Google Drive 提供同一套教材。方法、必要參考、練習�
 
 下載教材後，將上表連結的 `packs/*.md` 與本次資料一起上傳。圖片製作搭配可用的圖片編輯工具，帳戶操作搭配已授權的連線。Meta 新建廣告先存成暫停狀態，啟用與預算調整依本次授權執行
 
+**11/28 新增：Google 搜尋品質與資格檢核**
+
+文章準備發布，或網站已有內容、想找出改善項目時，可用 [Google Search Ranking Audit](packs/audit-google-search-ranking.md) 檢查讀者任務、內容與來源、搜尋資格、頁面體驗及適用的垃圾內容政策。提供 Search Console 資料時，也可分析 Google 更新前後的流量變化
+
+結果分列「符合檢查／需要修訂／待查／不適用」，附問題位置、官方依據、修訂優先順序與驗收條件。草稿的實際索引狀態、Googlebot 存取與效能，依發布後取得的證據確認
+
+上傳[完整方法包](packs/audit-google-search-ranking.md)，連同網址或文章草稿交給 AI，例如：
+
+> 請用 Google Search Ranking Audit 檢核 https://example.com/，列出符合檢查、需要修訂、待查與不適用項目，附來源、優先順序與驗收條件
+
+方法包包含英文 Skill 全文及三份參考文件：[核心檢核清單](supplements/audit-google-search-ranking/references/checklist.md)、[垃圾內容政策適用範圍](supplements/audit-google-search-ranking/references/spam-policy.md)、[排名變化與意見回饋](supplements/audit-google-search-ranking/references/ranking-changes.md)。同一方法也已收錄於 [ThinkWithBlack Skills 套件](https://github.com/backtrue/thinkwithblack-skills/tree/main/skills/audit-google-search-ranking) 與會員 MCP；[獨立開源 repo](https://github.com/backtrue/Google-Search-Rabking-Hub-Audit) 提供 Skill 原始檔與介面設定
+
 ### 既有方法的近期更新
 
 **11/11 的教材更新補強了判斷與行動的連結。** 各方法會交代這次要做的決定、應守住的條件、需要的證據，以及條件改變時的調整做法。例如 [單品貢獻毛利計算](packs/mk-059.md) 會接著判斷商品可承受的折扣，費用隨折扣變動時逐一重算，讓促銷條件有可核對的依據

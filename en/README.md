@@ -277,6 +277,18 @@ When you already have an article, an ad image, or an operating question to inves
 
 After downloading the package, upload the linked `packs/*.md` file alongside your material for the task. Supplemental packs retain their source languages: English for `speak-human-en` and `audit-google-search-ranking`, and Traditional Chinese for the other five tools. Image production pairs with an available image-editing tool, and account operations use an authorized connection. New Meta ads are saved in a paused state first, with activation and budget adjustments carried out according to your authorization for the task
 
+**Added 11/28: Google Search quality and eligibility audit**
+
+Use [Google Search Ranking Audit](packs/audit-google-search-ranking.md) before publishing an article or when you want to identify improvements to existing website content. It reviews reader tasks, content and sources, search eligibility, page experience, and applicable spam policies. With Search Console data, it can also analyze traffic changes around Google updates
+
+Findings are grouped as “Meets the check,” “Needs revision,” “Pending verification,” and “Not applicable,” with issue locations, official sources, revision priorities, and acceptance criteria. For drafts, actual indexing, Googlebot access, and performance are checked using evidence obtained after deployment
+
+Upload the [complete method pack](packs/audit-google-search-ranking.md) alongside your URL or article draft, then ask:
+
+> Use Google Search Ranking Audit to review https://example.com/. Group findings as Meets the check, Needs revision, Pending verification, and Not applicable, with sources, priorities, and acceptance criteria
+
+The pack includes the full English Skill and three references: [core checklist](supplements/audit-google-search-ranking/references/checklist.md), [spam-policy applicability](supplements/audit-google-search-ranking/references/spam-policy.md), and [ranking changes and feedback](supplements/audit-google-search-ranking/references/ranking-changes.md). The same method is available in the [ThinkWithBlack Skills package](https://github.com/backtrue/thinkwithblack-skills/tree/main/skills/audit-google-search-ranking) and member MCP; the [standalone open-source repository](https://github.com/backtrue/Google-Search-Rabking-Hub-Audit) provides the Skill source files and interface configuration
+
 ### Recent updates to existing methods
 
 **The 11/11 materials update strengthens the link between judgment and action.** Each method spells out the decision to make in this session, the conditions that must hold, the evidence required, and how to adjust when conditions change. For example, [Product contribution margin](packs/mk-059.md) now continues into evaluating what discount a product can support, recalculating item by item when fees vary with the discount so promotional terms stay anchored to verifiable numbers
