@@ -1,6 +1,6 @@
 # Google Search Ranking Audit
 
-版本：2026.11.28-free.1｜原文語言：en
+版本：2026.12.02-free.1｜原文語言：en
 
 # Google Search Ranking Audit
 

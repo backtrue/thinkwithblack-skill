@@ -1,7 +1,7 @@
 # ThinkWithBlack free method index
 
-Materials version: 2026.11.28-en.1 | 365 methods | Language: English
-Chinese source version: 2026.11.28-free.1
+Materials version: 2026.12.02-en.1 | 365 methods | Language: English
+Chinese source version: 2026.12.02-free.1
 
 ## Read this first
 
@@ -383,10 +383,10 @@ Each method pack includes the shared rules, complete method, required references
 
 ## Source-language supplemental tools
 
-- [speak-human-tw: Traditional Chinese editing helper](packs/speak-human-tw.md) — includes the complete original-language writing example
+- [speak-human-tw: Traditional Chinese review helper](packs/speak-human-tw.md) — includes the original-language review workflow and supporting references
 - [resize-ad-creatives: Ad creative resizing](packs/resize-ad-creatives.md) — multiple aspect ratios, safe zones and placement-ready image delivery; Traditional Chinese source
 - [article-to-social-posts: Article to five social platforms](packs/article-to-social-posts.md) — platform-specific copy, language editing and publication formatting; Traditional Chinese source
 - [speak-human-en: Natural English writing and editing](packs/speak-human-en.md) — preserve facts, evidence and author voice; English source
 - [black-meta-ad-setting: Black Meta ad setup](packs/black-meta-ad-setting.md) — campaign planning, creative sizes, Safe Zone checks, placement setup, upload verification and authorized activation; Traditional Chinese source
-- [understand-problem-to-action: Traditional Chinese editing helper](packs/understand-problem-to-action.md) — includes the complete original-language writing example
+- [understand-problem-to-action: Traditional Chinese review helper](packs/understand-problem-to-action.md) — includes the original-language review workflow and supporting references
 - [audit-google-search-ranking: Google Search Ranking Audit](packs/audit-google-search-ranking.md) — evidence-backed checks, revisions and acceptance criteria for Google Search; English source

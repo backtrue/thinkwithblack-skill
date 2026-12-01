@@ -1,5 +1,5 @@
 {
-  "version": "2026.11.28-free.1",
+  "version": "2026.12.02-free.1",
   "entries": [
     {
       "id": "INF-05-07",
@@ -4028,13 +4028,11 @@
   "supplements": [
     {
       "id": "speak-human-tw",
-      "name": "說人話：繁中去 AI 味",
-      "description": "校對與改寫既有繁體中文長短稿件，保留事實、作者口吻與條件，附完整長文參考範例",
+      "name": "說人話：繁體中文審稿",
+      "description": "審查全文觀點、材料、段落與語感，交付前必查內部工作用語及防禦性用語，附問題與複審結果",
       "source": "supplements/speak-human-tw/SKILL.md",
       "references": [
         "supplements/speak-human-tw/LICENSE",
-        "supplements/speak-human-tw/references/examples.md",
-        "supplements/speak-human-tw/references/long-form-approved-example.md",
         "supplements/speak-human-tw/references/patterns.md",
         "supplements/speak-human-tw/references/protected-content.md",
         "supplements/speak-human-tw/references/scenes.md",
@@ -4075,11 +4073,9 @@
         "supplements/article-to-social-posts/references/speak-human-en/references/editing-examples.md",
         "supplements/article-to-social-posts/references/speak-human-tw/references/taiwan-localization.md",
         "supplements/article-to-social-posts/references/speak-human-tw/references/scenes.md",
-        "supplements/article-to-social-posts/references/speak-human-tw/references/examples.md",
         "supplements/article-to-social-posts/references/speak-human-tw/references/voice-and-rhythm.md",
         "supplements/article-to-social-posts/references/speak-human-tw/references/protected-content.md",
-        "supplements/article-to-social-posts/references/speak-human-tw/references/patterns.md",
-        "supplements/article-to-social-posts/references/speak-human-tw/references/long-form-approved-example.md"
+        "supplements/article-to-social-posts/references/speak-human-tw/references/patterns.md"
       ],
       "pack": "packs/article-to-social-posts.md",
       "language": "zh-TW"

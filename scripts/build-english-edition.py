@@ -142,7 +142,7 @@ Each method pack includes the shared rules, complete method, required references
             elif entry['id'] == 'resize-ad-creatives':
                 index+=f'- [{entry["id"]}: Ad creative resizing]({entry["pack"]}) — multiple aspect ratios, safe zones and placement-ready image delivery; Traditional Chinese source\n'
             else:
-                index+=f'- [{entry["id"]}: Traditional Chinese editing helper]({entry["pack"]}) — includes the complete original-language writing example\n'
+                index+=f'- [{entry["id"]}: Traditional Chinese review helper]({entry["pack"]}) — includes the original-language review workflow and supporting references\n'
     generated['INDEX.md'] = index.encode()
     return manifest, generated
 

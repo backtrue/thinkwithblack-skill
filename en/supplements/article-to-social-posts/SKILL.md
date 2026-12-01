@@ -66,7 +66,7 @@ description: 將既有文章或已核准內容改寫成 Facebook、Threads、Ins
 
 先完成各平台初稿，再依語言載入並實際執行對應 Skill，最後核對原稿與平台格式後交付：
 
-- Facebook、Threads、Instagram：使用 [speak-human-tw](references/speak-human-tw/METHOD.md)，校準台灣用語、作者口吻、段落銜接與節奏
+- Facebook、Threads、Instagram：初稿完成後交由 [speak-human-tw](references/speak-human-tw/METHOD.md) 審稿；本流程依審稿意見修訂全文，再將實際修訂稿交回複審，通過後交付貼文成品
 - X、LinkedIn：使用 [speak-human-en](references/speak-human-en/METHOD.md)，以自然英文重整句子與論述，保留作者立場、事實與證據強度
 
 潤稿是必要步驟，不以「自行檢查語感」取代，不只在文件中提及 Skill 名稱。遵循各 Skill 根層指示，依當次改寫分支讀取所需參考文件，不複製整份潤稿規則到本文件
@@ -87,7 +87,7 @@ description: 將既有文章或已核准內容改寫成 Facebook、Threads、Ins
 - 指定平台是否齊全；未指定時是否包含 Facebook、Threads、Instagram、X、LinkedIn
 - Facebook 本文是否完全沒有連結，留言連結是否另列
 - Facebook、Threads、Instagram 是否為繁中；X、LinkedIn 是否為英文，且各自針對平台重寫
-- 繁中與英文版本是否分別完成 speak-human-tw 與 speak-human-en 潤稿及保真回讀
+- 繁中版本是否完成初稿、speak-human-tw 審稿、本流程修訂與實稿複審；英文版本是否完成 speak-human-en 潤稿及保真回讀
 - Instagram 的配圖描述與導流位置是否符合實際素材及已確認設定
 - 原稿的品牌名稱、術語大小寫、數字、功能、案例與來源是否保真
 - CTA 是否指向正確的文章與整套工具，網址是否原樣保留

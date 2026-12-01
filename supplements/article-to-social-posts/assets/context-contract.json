@@ -1,6 +1,6 @@
 {
   "skill_id": "references/lecture-skills/article-to-social-posts/SKILL.md",
-  "source_sha256": "843e6ebcdfbbb5386b155cb00c9fc752272ab9dd7b50ceb6ad363062949da6bf",
+  "source_sha256": "33b71bc6ad8f8305a0c00ade0b7600701b14f29a4b1fddaa4fe82ef21c7f0dfb",
   "role": "unneeded",
   "stages": {
     "execute": {
@@ -105,7 +105,7 @@
     "field_requirements": []
   },
   "schema_version": 1,
-  "method_sha256": "843e6ebcdfbbb5386b155cb00c9fc752272ab9dd7b50ceb6ad363062949da6bf",
+  "method_sha256": "33b71bc6ad8f8305a0c00ade0b7600701b14f29a4b1fddaa4fe82ef21c7f0dfb",
   "method_path": "supplements/article-to-social-posts/SKILL.md",
   "source_language": "zh-TW",
   "source_note": "Source excerpts preserve the reviewed method language; structured checks are shared across editions."
