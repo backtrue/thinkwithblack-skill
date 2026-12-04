@@ -4,41 +4,39 @@ English · [繁體中文](https://github.com/backtrue/thinkwithblack-skill/blob/
 
 **by ThinkWithBlack | Your AI business partner**
 
-**Have a product but unsure what to do next? Work with an AI business partner built on hands-on marketing experience across markets to choose your next step and get it done**
+**Running a business on your own or with a few people, and stuck on marketing? You can't find customers, your ads cost money but bring no orders, or you just don't know what to do next. Tell an AI what's going on and give it the material you already have, and these free methods will help you work out what to do first and get it done**
 
 365 free marketing methods + 7 supplemental tools
 
-**[Download the full materials package](https://github.com/backtrue/thinkwithblack-skill/releases/latest)** · [Start your first conversation with your product](#start-your-first-task-in-three-steps)
+**[Download the full materials package](https://github.com/backtrue/thinkwithblack-skill/releases/latest)** · [Start your first conversation with your problem](#start-your-first-task-in-three-steps)
 
-## Your product is ready. What should you do first?
+## Is this where your marketing gets stuck?
 
-You have a product and want to start selling it. People suggest building a website, running social channels, filming videos, buying ads, or finding retail channels, and every option takes time and money. You need to decide: who should you sell to first, what would make them consider your product, and what single task should you handle today
+You have a product or service: a shop, an online store, an app you built, or a skill you sell as a freelancer. You do most of the marketing yourself, or share it with one or two other people. On top of that, you have stock to manage, orders to ship, customers to look after, and books to keep, so there isn't much time left to think about marketing
 
-You can start directly with “I have this product, and I do not know my next step.” Bring your product photos, specifications, or product page, and explain where things stand. If you already have customer inquiries or orders, bring them too; if you are still preparing to launch, start from the product itself and the market you want to reach
+And marketing tends to get stuck in a few familiar places:
 
-At this stage, you need a business partner that works through the task with you: reviewing the information on hand, organizing your options, giving a reason for what to do first, and completing that piece of work. You finish knowing what to prepare today, how to put the result to use, and how to check incoming orders against your spending after you run it
+| Where you might be stuck | Start with this method |
+|---|---|
+| **You can't find customers.** You want more visibility so potential customers know about you, but you don't know where to start looking | [MK-032 Need-trigger event ideation](packs/mk-032.md): find the situations that make people start looking for a product or service like yours |
+| **Platform traffic is down and fees keep rising.** The platform that used to bring you customers is getting harder to sell on, and you can't decide whether to move somewhere else or build your own website | [MK-088 Channel-exclusive bundle design](packs/mk-088.md): give each channel its own product bundles so customers aren't just comparing prices |
+| **You spent money on ads, but orders didn't go up.** The ads bring follows or clicks, yet orders are about the same as before you advertised, and you can't tell whether the results are good or bad | [MK-160 Translate Business Goals into Meta Ad Tasks](packs/mk-160.md): pin down what the ads should achieve, then check whether the campaign objective and settings match it |
+| **You don't know what to post on social media.** You know you should be posting, but when you sit down to write, you have no idea what this week's post should say | [MK-417 Monthly Social Theme Breakdown](packs/mk-417.md): plan the themes for the month, then break them into topics you can post each week |
+| **You don't know where your money should go.** Your budget is limited, and you can't decide whether to start with word of mouth, ads, or another channel | [MK-242 Assign Search Demand to Channels](packs/mk-242.md): sort what people are searching for into ads, SEO, both, or nothing for now, so your limited budget goes where it can pay off first |
 
-## Put practical marketing methods to work with your AI on real business problems
+If these problems drag on, you end up trying things as you go. One day you hear someone say short videos work, so you start filming. The next, someone recommends ads, so you top up your ad account. Each attempt takes time and money, and you still can't tell which one actually helped. When you pick the wrong channel, the money is gone and you don't have more customers to show for it. After a few rounds without results, it's easy to start wondering whether you're cut out for marketing at all, and to stop trying
 
-**ThinkWithBlack Skills** turns the creator's years of hands-on marketing and teaching experience into method packs. When you give your AI the index, the full text of a selected method, and your product data, you can work through the task together step by step. Each method specifies what information to inspect, how to form a recommendation, what deliverable to complete, and how to verify the result
+If you could first figure out which problem you're stuck on and what the first step should be, you could put your limited time and budget into that one thing. Tell an AI what's going on and give it the material you have, work through the matching method together, and you come away with something you can use right away, such as a list of post topics, a draft post, or a review of your ads. You'll also know what to check next. These 365 free marketing methods are here to help you do exactly that
 
-This AI business partner provides three things:
+## Who these 365 methods are for
 
-- **Identify what to do first from your product and current situation**: organize the data you already have, compare your available options, and propose a first action with the reasoning behind it
-- **Apply cross-market practical experience to your business**: draw on experience from work across Taiwan, China, and Japan to factor your customers, sales channels, and transaction terms into the plan
-- **Produce the work with you**: once you choose today's task, complete evidence-backed product claims, audience candidates, content drafts, or marketing plans, along with instructions on how to use them and what to check
+**ThinkWithBlack Skills** is for people whose product or service is ready but who still have to handle the marketing themselves. It contains 365 free marketing methods and 7 supplemental tools, covering everything from finding customers and writing copy to running ads, managing social media, and bringing customers back, all organized in one [index](INDEX.md). Each method tells the AI what information to read, what to produce, and how to check the result
 
-Adding these Skills gives the AI the complete methods, data requirements, and verification rules in this collection. Your product and market data determine how far this session can go; the method makes sure each step produces something concrete
+You may have already asked an AI how to market your business and gotten a long list of suggestions. Every item sounds reasonable, but you don't know which one to do first. There's no shortage of marketing articles and courses online either, but they use someone else's example, and that may not fit your shop or your budget. Hiring a freelancer or agency can get the work done, but you may not understand why they recommend what they do, and the next time a new problem comes up, you have to go looking for help again. With these methods, the AI first finds the one method in the index that matches the problem in front of you, reads your information the way that method describes, explains why it recommends doing that step first, and then helps you do it
 
-## Start with the product in your hands and find one step you can finish today
+Say you run a small yakiniku bento shop on a side street. You have plenty of good reviews on Google Maps, but not many people walk by. You give the AI your shop description, menu, and Google reviews, and tell it you don't know how to let people nearby know about you. The AI picks [MK-032 Need-trigger event ideation](packs/mk-032.md) from the index and works out what happens in someone's day that makes them start looking for food, such as having only 30 minutes for lunch, working late and not wanting anything greasy, or taking the family out for a weekend meal. Once you have that list of trigger events, you know who this week's posts are for, which photos to put on your Google Business Profile, and where people nearby are likely to see you. When that step is done, if you want to understand why people look but don't buy, you can move on to [MK-148 Purchase Concern Classification](packs/mk-148.md), one question at a time
 
-Suppose you are preparing to sell a travel tumbler. You have photos, specifications, and a price, and you are deciding whether to build a website first or run ads. You can hand that material to the AI and say where you are hesitating
-
-If you are still organizing how to introduce the product to customers, both a website and an ad will need those facts. Start with [Product facts](packs/mk-001.md) to verify which specifications can be cited and which claims still need evidence. After reading the method, the AI organizes the facts you already have so you know what you can reliably use to introduce the tumbler
-
-If you then want to know which feature is worth leading with, choose [Unique selling points](packs/mk-002.md). In the fictional exercise included with the materials, two tumblers list weights of 280g and 320g, so “40g lighter than this comparison product” is a claim you can verify against the specs. Whether it belongs as the main message still depends on who you want to serve, how they use the cup, and why they choose one
-
-When you answer “I do not know what customers care about yet,” the method tells the AI to use your existing evidence to list candidate angles and ways to verify them, explain what to check first and why, and show what you can complete after that check. You can choose from those candidates and turn a vague question like “How do I sell this?” into one concrete task on your desk
+These methods were compiled by YuTing Chiu (小黑老師). He is a former Marketing Director at uitox Global Ecommerce Group and a former Headquarters Marketing Manager at Buynow China, the author of 《網路集客力》 (a book on marketing from SEO to Facebook), and has taught Meta advertising for many years. His work spans markets in Taiwan, China, and Japan. He turned years of practical teaching and front-line marketing work into these method packs and released them free under the [MIT License](LICENSE), so anyone can download them and read every method in full. For more about his background, see [What work has the person who compiled these methods done?](#what-work-has-the-person-who-compiled-these-methods-done)
 
 This collection works like a **marketing medical center**: methods from different disciplines live in one [method index](INDEX.md) so the AI can choose based on the problem in front of you. You upload the full text of the named method pack and complete one task at a time; when it is done, bring the next question to work on pricing, promotion, search, or repeat purchases
 
@@ -47,20 +45,39 @@ This collection works like a **marketing medical center**: methods from differen
 
 | Area | A question you may be facing | Example method |
 |---|---|---|
-| **Product positioning and customer research** (44 methods) | Who should buy my product, and how do features become selling points customers care about? | [Persona candidates](packs/mk-016.md) |
-| **Product strategy, pricing and profitability** (46 methods) | What should I charge, and how much do I keep from each order? | [Product contribution margin](packs/mk-059.md) |
+| **Product positioning and customer research** (44 methods) | Who should buy my product? What happens in a customer's life that makes them come looking for me? | [Need-trigger event ideation](packs/mk-032.md) |
+| **Product strategy, pricing and profitability** (46 methods) | Business is slowing down. Should I check traffic, conversion, or order value first? What should I charge? | [Revenue-gap decomposition](packs/mk-073.md) |
 | **Annual plans and promotions** (29 methods) | Running late on the November 11 shopping event? How should campaign tasks be scheduled? | [Campaign preparation timeline](packs/mk-099.md) |
-| **Product pages, ad copy and creative** (40 methods) | How do I make a product page persuasive or write ad copy? | [Three-line ad copy](packs/mk-137.md) |
-| **Meta ads and retargeting** (25 methods) | Shoppers add to cart without buying. How should I follow up? | [Cart abandonment obstacles](packs/mk-174.md) |
+| **Product pages, ad copy and creative** (40 methods) | People look but don't buy. What makes them hesitate? How should I write ad copy? | [Purchase Concern Classification](packs/mk-148.md) |
+| **Meta ads and retargeting** (25 methods) | Should my ads optimize for traffic or sales? Shoppers add to cart without buying. How should I follow up? | [Translate Business Goals into Meta Ad Tasks](packs/mk-160.md) |
 | **Google ads and video marketing** (51 methods) | How should I organize search terms or plan video and Shopping campaigns? | [Search term opportunities](packs/mk-234.md) |
 | **SEO, AEO, GEO and AI search** (58 methods) | What website content needs strengthening, and do AI answers mention my brand? | [AI brand mentions](packs/mk-363.md) |
-| **Customer retention, LINE and email** (47 methods) | Customers buy once. How do I plan for a second purchase? | [First repeat-purchase plan](packs/mk-390.md) |
+| **Customer retention, LINE and email** (47 methods) | Platform fees keep rising. How do I bring customers onto my own list? Customers buy once. How do I plan for a second purchase? | [Campaign contact-list building design](packs/mk-116.md) |
 | **Social content planning** (10 methods) | What should our social channels cover this month to carry a campaign theme forward? | [Monthly social topics](packs/mk-417.md) |
 | **Measurement and marketing decisions** (15 methods) | Where do visitors come from, where do they drop off, and what should we track? | [Website funnel event plan](packs/mk-436.md) |
 
 This overview groups the [365 methods in version 2026.10.25-free.2](catalog.json) by primary use, counting each method once; see [recent updates](#updates) for the current version. Actual method selection follows the index and each method's scope, completing the current task from the data you provide; account connections and live operations are handled through [advanced services](PUBLIC_BOUNDARY.md)
 
 </details>
+
+
+## Once you pick this step, produce the deliverable together
+
+Each method ends with a deliverable you can check and keep using. For the bento shop, the table of trigger events from MK-032 might include:
+
+| What this session completes | How to use it once you have it |
+|---|---|
+| Trigger events: having only 30 minutes for lunch, working late and not wanting anything greasy, taking the family out for a weekend meal | Decide which situation to lead with in posts, menu photos, and your Google Business Profile |
+| When customers start looking: close to noon, before leaving work, weekend mornings | Schedule when posts and limited-time offers appear |
+| To verify: whether nearby office workers really care about meals that are less greasy | Look for evidence in Google reviews and customer questions before deciding whether to lead with it |
+
+See the full walkthrough in the [three consulting tasks example](examples/consultant-decisions.md).
+
+When you switch to another task, the deliverable changes with it. For campaign planning, you finish with a budget and work schedule; for one-time buyers, you finish with contact timing, a recommended second product, and a reminder plan. You can select tasks one by one from the [method index](INDEX.md), upload the full method pack with your data for that task, and complete the deliverable
+
+That deliverable gives you copy to introduce the product and a plan you can execute. After you run it, bring back customer responses and orders to check how the approach performed and decide the next step. You keep the [case continuation summary](context/CASE_CONTEXT.template.md) yourself; next time, upload it alongside the method pack and updated data so the AI can build on what you have already confirmed
+
+Through that process, you also practice reading data, understanding the reasoning behind a choice, and checking the output. The work you complete stays with you and your team, giving you verifiable records and a repeatable approach the next time a similar problem comes up
 
 ## Change the market, and bring in that market's customers and conditions
 
@@ -80,49 +97,11 @@ For example, the same delivery promise needs to be checked against the service a
 
 The materials are available in [Traditional Chinese](https://github.com/backtrue/thinkwithblack-skill/blob/main/README.md) and English so teammates working in different languages can use the same methods and check data from their respective markets
 
-## Once you pick this step, produce the deliverable together
-
-Continuing with the travel tumbler scenario, if you decide to organize selling points first, you should finish with content you can verify and put to work. Using the fictional specs in the materials, the deliverable can include:
-
-| What this session completes | How to use it once you have it |
-|---|---|
-| Comparison basis: this model is 280g, the comparison model is 320g, a 40g difference | Check the specifications and comparison conditions for both models to confirm where the claim applies |
-| Usable claim: “40g lighter than the comparison model in this review” | Use as source material for product descriptions or ad copy while keeping the comparison model and source attached |
-| Angle to verify: whether people who carry water daily care about this weight difference | Treat as a customer need to verify; add customer inquiries or responses before deciding whether to make it the main hook |
-
-See the full walkthrough in the [three consulting tasks example](examples/consultant-decisions.md). When a fact changes, the method also requires updating every affected recommendation. For instance, if this tumbler's weight is corrected to 330g against the 320g comparison model, it is now 10g heavier (330 − 320 = 10). You withdraw the “40g lighter” candidate and any copy built on it, keep the updated specification and comparison source, organize new candidates from the remaining verified facts, and choose the lead angle based on evidence of customer demand
-
-When you switch to another task, the deliverable changes with it. For campaign planning, you finish with a budget and work schedule; for one-time buyers, you finish with contact timing, a recommended second product, and a reminder plan. You can select tasks one by one from the [method index](INDEX.md), upload the full method pack with your data for that task, and complete the deliverable
-
-That deliverable gives you copy to introduce the product and a plan you can execute. After you run it, bring back customer responses, orders, and actual costs to check how the approach performed and decide the next step. You keep the [case continuation summary](context/CASE_CONTEXT.template.md) yourself; next time, upload it alongside the method pack and updated data so the AI can build on what you have already confirmed
-
-Through that process, you also practice reading data, understanding the reasoning behind a choice, and checking the output. The work you complete stays with you and your team, giving you verifiable records and a repeatable approach the next time a similar problem comes up
-
-<details>
-<summary><strong>How does this deliverable affect an expense? A cost comparison example</strong></summary>
-
-Continuing with the travel tumbler task, suppose you originally received an NT$6,000 quote to outsource organizing the product information, writing the introduction, and laying out the page. Using this method, you complete the product information and draft introduction yourself; once that draft passes acceptance, the outside scope narrows to editing and layout at a revised quote of NT$2,000, with the same final deliverable and acceptance standard under both options
-
-Suppose completing that draft adds NT$300 in tool costs and takes 4 extra hours of your time compared with the original outsourcing plan, valued at NT$300 per hour. The time valuation measures the resource you put in yourself, while cash outlay is tracked separately. All figures here are hypothetical assumptions for illustration; replace them with your own quotes and records when comparing a real job
-
-| Comparison item | Amount |
-|---|---:|
-| Original outsourcing plan (cash outlay) | NT$6,000 |
-| Remaining outsourcing fee after completing the accepted draft yourself (cash outlay) | NT$2,000 |
-| Additional tool cost (cash outlay) | NT$300 |
-| Estimated value of incremental time vs. original plan: 4 hours × NT$300 (time cost) | NT$1,200 |
-
-Cash outlay drops from NT$6,000 to NT$2,300 (2,000 + 300), a cash difference of **NT$3,700** (6,000 − 2,000 − 300 = 3,700); including the NT$1,200 valuation for the 4 incremental hours gives a difference after time cost of **NT$2,500** (6,000 − 2,000 − 300 − 1,200 = 2,500)
-
-NT$3,700 is the reduction in cash spending, leaving those funds on hand for other uses; NT$2,500 is the cost difference after counting your added time investment. In a real assessment, check the before-and-after quotes, draft acceptance result, tool bills, and time logs item by item; if the draft needs rework, add the extra fees and hours back into the calculation before deciding which parts to handle in-house and which to outsource
-
-</details>
-
 ## What work has the person who compiled these methods done?
 
-<a href="https://bio.thinkwithblack.com/"><img src="https://thinkwithblack.com/learning-media/chiu-yu-ting.jpg" alt="Chiu Yu-Ting (Teacher Black)" width="180" height="270"></a>
+<a href="https://bio.thinkwithblack.com/"><img src="https://thinkwithblack.com/learning-media/chiu-yu-ting.jpg" alt="YuTing Chiu (小黑老師)" width="180" height="270"></a>
 
-**Chiu Yu-Ting (邱煜庭), known as Teacher Black (小黑老師) | Creator of Marketing Skills for Everyone**
+**YuTing Chiu (小黑老師) (小黑老師) | Creator of Marketing Skills for Everyone**
 
 My career spans markets in Taiwan, China, and Japan, covering ecommerce, physical retail channels, corporate consulting, and teaching. I compiled years of practical teaching and ongoing front-line marketing work into methods you can load into an AI and use alongside your own product and operating conditions
 
@@ -135,11 +114,11 @@ My career spans markets in Taiwan, China, and Japan, covering ecommerce, physica
 
 These roles, specialties, and teaching records are listed on the [Shumai Institute instructor profile](https://www.shumai.com.tw/backtrue), and my cross-market background is on my [personal website](https://bio.thinkwithblack.com/). I have worked in SEO since 2004 and continue to teach search, marketing, and practical AI workflows; see my [SEO and teaching background](https://aeogeo.thinkwithblack.com/about) and [book publication record](https://www.eslite.com/product/1001122231993940)
 
-## Bring your product and start your first conversation
+## Bring your problem and start your first conversation
 
 **One skill a day. One marketing problem solved**
 
-After downloading the free package, you can begin with “I have this product, and I do not know my next step.” The quick-start guide walks you through uploading the index, your product data, and a method pack so you can start with one task right in front of you
+After downloading the free package, you can start by describing the problem you're stuck on, for example “I don't have any customers, and I don't know where to start.” The quick-start guide walks you through uploading the index, your information, and a method pack so you can start with one task right in front of you
 
 Current English edition `2026.11.28-en.1`, based on Chinese version `2026.11.28-free.1`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 7 supplemental tools:
 
@@ -174,7 +153,7 @@ The free edition provides usable marketing methods; paid MCP services handle dat
 
 [Read my original post on AI, learning opportunities, and resource gaps (in Chinese)](https://www.facebook.com/backtrue/posts/pfbid0194Rrzy4dXVWXjKxFmnr9eLppVzJiEU8hqDXtBvWDTBCBhu4tB5fQgdEu7yVNR8xl)
 
-**[Download the full materials package and start with your product](https://github.com/backtrue/thinkwithblack-skill/releases/latest)**
+**[Download the full materials package and start with your problem](https://github.com/backtrue/thinkwithblack-skill/releases/latest)**
 
 ---
 
@@ -186,17 +165,16 @@ The free edition provides usable marketing methods; paid MCP services handle dat
 
 ### 1. Download the materials and upload the index
 
-[Download the full materials package](https://github.com/backtrue/thinkwithblack-skill/releases/latest) (for the English-only release ZIP, choose the file whose name contains `-en-`) and extract it. In an AI chat that supports file reading—such as ChatGPT, Claude, or Gemini—upload `INDEX.md`. If you are working from the full bilingual package or repository, select `en/INDEX.md` and `en/packs/`
+[Download the full materials package](https://github.com/backtrue/thinkwithblack-skill/releases/latest) (for the English-only release ZIP, choose the file whose name contains `-en-`) and extract it. In an AI chat that supports file reading, such as ChatGPT, Claude, or Gemini, upload `INDEX.md`. If you are working from the full bilingual package or repository, select `en/INDEX.md` and `en/packs/`
 
-### 2. Bring your product and describe where things stand
+### 2. Describe the problem you're stuck on and attach anything related
 
-Attach your product photos, specifications, product page copy, or PDF, and paste the starter prompt below. Fill in what you already know; if you are still deciding on a target market, say that directly
+Describe the problem in your own words, for example “My shop has very few customers, and I don't know how to let people nearby know about us” or “I spent money on ads, but orders didn't go up.” Attach product photos, specifications, your product page, posts, ad reports, or a PDF, and paste the starter prompt below. Fill in what you already know; if you are still deciding on a target market, say that directly
 
 ```text
-I have this product, and I do not know what to do first. Please review the attached product information
+I have the marketing problem below. Please review the attached material and help me figure out what to do first
 
-Read the attached INDEX.md first and select the single method from the index that fits the task in front of me
-If we need to confirm which product facts can be cited first, start with Product facts (mk-001)
+Read the attached INDEX.md first and select the single method from the index that fits the problem in front of me
 Tell me which packs/*.md file to upload, and wait until you have read the full method pack before starting
 
 Follow the method to organize the information we already have, state what we can complete in this session, and explain why you recommend doing this first
@@ -205,13 +183,13 @@ When more information is needed, explain which judgment that piece of data will 
 Once we choose today's task, complete the deliverable according to the method and tell me how to use and verify it
 When I switch to a new question later, check the index again and tell me the filename if another method pack is needed
 
-My product and current situation: [fill in what you know, or ask the AI to read the attachments first]
+My problem and current situation: [describe it in your own words, or ask the AI to read the attachments first]
 Market I want to sell in: [fill in the region, or note if you are still deciding]
 ```
 
 ### 3. Upload the method pack and your data, then begin
 
-From `packs/` (or `en/packs/` in the bilingual package), upload the `.md` file the AI names along with your product data, report, or draft for this task. Each method pack already combines the full step-by-step workflow, shared rules, required references, and license
+From `packs/` (or `en/packs/` in the bilingual package), upload the `.md` file the AI names along with your product data, customer feedback, report, or draft for this task. Each method pack already combines the full step-by-step workflow, shared rules, required references, and license
 
 If you are still preparing your own data, run your first task with the [fictional practice data](examples/README.md); if you work on the same brand regularly, fill out a [brand context template](context/MARKETING_CONTEXT.template.md) and upload it together
 
@@ -248,12 +226,17 @@ The public scope is managed by [free-content.json](free-content.json); see [RELE
 
 | The problem on your desk | Open this Skill | What you will complete |
 |---|---|---|
-| My product has many features. Which ones can I actually support in copy? | [Product facts](packs/mk-001.md) | A table of citable product facts and a list of missing evidence |
-| After subtracting costs from the price, how much does each order leave? | [Product contribution margin](packs/mk-059.md) | Itemized costs per order, the calculation formula, and unit contribution |
-| How should I set the ad budget for a seasonal campaign? | [Campaign budget and profit forecast](packs/forecast-event-profit.md) | Budget, revenue, and contribution scenarios estimated from historical data |
-| How should I follow up with customers who bought only once? | [First repeat-purchase plan](packs/mk-390.md) | Repeat-purchase timing, a recommended second product, and a reminder schedule |
-| The newsletter body is ready. How should I write the subject line? | [Newsletter subject lines](packs/mk-411.md) | Subject-line drafts matched to the email content |
-| Even teammates cannot explain our membership rules clearly? | [Membership-rule simplification](packs/simplify-member-rules.md) | Customer-facing rules, a before-and-after comparison, and comprehension check questions |
+| I don't have customers, and I don't know when they would come looking for me | [Need-trigger event ideation](packs/mk-032.md) | A table of specific, observable trigger events |
+| My ads get clicks and follows, but no orders | [Translate Business Goals into Meta Ad Tasks](packs/mk-160.md) | The business result the ads should deliver, the campaign objective, and how to judge results |
+| My posts get lots of engagement, but nobody asks and nobody buys | [Diagnose High-Engagement, Low-Sales Posts](packs/mk-209.md) | The gap between engagement and the business goal, plus a direction for fixing it |
+| Platform fees keep rising, and I want my own website or customer list | [Channel-exclusive bundle design](packs/mk-088.md) | How product bundles differ across channels |
+| I don't know what to post on social media this month | [Monthly Social Theme Breakdown](packs/mk-417.md) | Topic ideas that connect themes to customer needs and products |
+| Business is slowing down, and I don't know where to check first | [Revenue-gap decomposition](packs/mk-073.md) | A breakdown of the traffic, conversion, and order-value gaps, and what to check first |
+| People look but don't buy, and I don't know what they're unsure about | [Purchase Concern Classification](packs/mk-148.md) | Concerns grouped by price, trust, use, and delivery |
+| I want to know whether AI answers mention my brand | [AI Search Test Question Bank](packs/mk-358.md) | A test question bank of definition, comparison, scenario, and decision questions |
+| How should I follow up with customers who bought only once? | [First Repeat Purchase Promotion Plan](packs/mk-390.md) | Repeat-purchase timing, a recommended second product, and a reminder schedule |
+| After subtracting costs from the price, how much does each order leave? | [Per-product contribution margin calculation](packs/mk-059.md) | Itemized costs per order, the calculation formula, and unit contribution |
+| The newsletter body is ready. How should I write the subject line? | [Newsletter Subject Line Draft](packs/mk-411.md) | Subject-line drafts matched to the email content |
 
 **[Browse all 365 Skills →](INDEX.md)**
 
@@ -291,7 +274,7 @@ The pack includes the full English Skill and three references: [core checklist](
 
 ### Recent updates to existing methods
 
-**The 11/11 materials update strengthens the link between judgment and action.** Each method spells out the decision to make in this session, the conditions that must hold, the evidence required, and how to adjust when conditions change. For example, [Product contribution margin](packs/mk-059.md) now continues into evaluating what discount a product can support, recalculating item by item when fees vary with the discount so promotional terms stay anchored to verifiable numbers
+**The 11/11 materials update strengthens the link between judgment and action.** Each method spells out the decision to make in this session, the conditions that must hold, the evidence required, and how to adjust when conditions change. For example, [Revenue-gap decomposition](packs/mk-073.md) breaks a drop in revenue into the gaps in traffic, conversion, and order value, decides which one to check first, and sets out the next step and when to review it
 
 **The 11/8 Traditional Chinese editing update adds direct, affirmative wording.** Revisions state the point, applicable conditions, and concrete actions directly while preserving the author's views, figures, sources, and necessary context
 
