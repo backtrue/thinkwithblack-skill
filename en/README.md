@@ -36,7 +36,7 @@ You may have already asked an AI how to market your business and gotten a long l
 
 Say you run a small yakiniku bento shop on a side street. You have plenty of good reviews on Google Maps, but not many people walk by. You give the AI your shop description, menu, and Google reviews, and tell it you don't know how to let people nearby know about you. The AI picks [MK-032 Need-trigger event ideation](packs/mk-032.md) from the index and works out what happens in someone's day that makes them start looking for food, such as having only 30 minutes for lunch, working late and not wanting anything greasy, or taking the family out for a weekend meal. Once you have that list of trigger events, you know who this week's posts are for, which photos to put on your Google Business Profile, and where people nearby are likely to see you. When that step is done, if you want to understand why people look but don't buy, you can move on to [MK-148 Purchase Concern Classification](packs/mk-148.md), one question at a time
 
-These methods were compiled by YuTing Chiu (小黑老師). He is a former Marketing Director at uitox Global Ecommerce Group and a former Headquarters Marketing Manager at Buynow China, the author of 《網路集客力》 (a book on marketing from SEO to Facebook), and has taught Meta advertising for many years. His work spans markets in Taiwan, China, and Japan. He turned years of practical teaching and front-line marketing work into these method packs and released them free under the [MIT License](LICENSE), so anyone can download them and read every method in full. For more about his background, see [What work has the person who compiled these methods done?](#what-work-has-the-person-who-compiled-these-methods-done)
+These methods were compiled by YuTing Chiu (小黑老師). He is a former Marketing Director at uitox Global Ecommerce Group and a former Headquarters Marketing Manager at Buynow China, the author of 《網路集客力：從 SEO 到 Facebook 的行銷新方略》 (a book on marketing from SEO to Facebook), and has taught Meta advertising for many years. His work spans markets in Taiwan, China, and Japan. He turned years of practical teaching and front-line marketing work into these method packs and released them free under the [MIT License](LICENSE), so anyone can download them and read every method in full. For more about his background, see [What work has the person who compiled these methods done?](#what-work-has-the-person-who-compiled-these-methods-done)
 
 This collection works like a **marketing medical center**: methods from different disciplines live in one [method index](INDEX.md) so the AI can choose based on the problem in front of you. You upload the full text of the named method pack and complete one task at a time; when it is done, bring the next question to work on pricing, promotion, search, or repeat purchases
 
@@ -101,7 +101,7 @@ The materials are available in [Traditional Chinese](https://github.com/backtrue
 
 <a href="https://bio.thinkwithblack.com/"><img src="https://thinkwithblack.com/learning-media/chiu-yu-ting.jpg" alt="YuTing Chiu (小黑老師)" width="180" height="270"></a>
 
-**YuTing Chiu (小黑老師) (小黑老師) | Creator of Marketing Skills for Everyone**
+**YuTing Chiu (小黑老師) | Creator of Marketing Skills for Everyone**
 
 My career spans markets in Taiwan, China, and Japan, covering ecommerce, physical retail channels, corporate consulting, and teaching. I compiled years of practical teaching and ongoing front-line marketing work into methods you can load into an AI and use alongside your own product and operating conditions
 
