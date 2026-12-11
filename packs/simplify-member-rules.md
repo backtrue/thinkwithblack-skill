@@ -1,6 +1,6 @@
 # simplify-member-rules｜會員規則簡化與理解檢查 方法包
 
-教材版本：2026.12.02-free.1
+教材版本：2026.12.11-free.1
 
 <a id="common-rules"></a>
 

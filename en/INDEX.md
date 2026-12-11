@@ -1,7 +1,7 @@
 # ThinkWithBlack free method index
 
-Materials version: 2026.12.02-en.1 | 365 methods | Language: English
-Chinese source version: 2026.12.02-free.1
+Materials version: 2026.12.11-en.1 | 365 methods | Language: English
+Chinese source version: 2026.12.11-free.1
 
 ## Read this first
 
