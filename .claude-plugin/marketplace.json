@@ -1,0 +1,21 @@
+{
+  "name": "thinkwithblack-365",
+  "owner": {
+    "name": "ThinkWithBlack",
+    "email": "backtrue@toldyou.co"
+  },
+  "metadata": {
+    "description": "365 份免費行銷方法與 7 項補充工具"
+  },
+  "plugins": [
+    {
+      "name": "thinkwithblack-365",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./claude/thinkwithblack-365"
+      ],
+      "description": "依行銷問題選擇方法，讀取完整教材並完成當次成果"
+    }
+  ]
+}

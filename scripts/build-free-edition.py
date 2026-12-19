@@ -8,9 +8,11 @@ ROOT=Path(__file__).resolve().parents[1]
 DOCS=['README.md','START_HERE.md','PUBLIC_SKILL_RULES.md','PUBLIC_BOUNDARY.md','LICENSE',
       'RELEASE.md','CHANGELOG.md','CONTRIBUTING.md','context/MARKETING_CONTEXT.template.md','context/CASE_CONTEXT.template.md',
       'examples/README.md','examples/product-facts.md','examples/cookie-costs.md','examples/cookie-repeat.md','examples/event-forecast.md','examples/member-rules.md','examples/consultant-decisions.md']
+INSTALL=['.claude-plugin/marketplace.json','claude/thinkwithblack-365/SKILL.md','claude/README.md']
 MAINTENANCE=['scripts/build-free-edition.py','scripts/verify-public-skills.py','tests/test_free_edition.py',
              '.github/workflows/prepare-thinkwithblack-release.yml','.gitignore',
-             'scripts/build-english-edition.py','tests/test_english_edition.py']
+             'scripts/build-english-edition.py','tests/test_english_edition.py',
+             'scripts/build-claude-edition.py','tests/test_claude_edition.py']
 FORBIDDEN=['.codex-plugin','.agents','.app.json','openai.yaml','validate-skill-run.py','check_assets.py']
 PRODUCT_PATTERNS=[r'THINKWITHBLACK_SYNC',r'Entry Router',r'approval_token',r'unsupported_by_current_mcp',
                   r'(?i)MCP runtime',r'TWB_REPOSITORY_READ_TOKEN',r'backtrue/thinkwithblack-mcp',
@@ -179,7 +181,7 @@ def english_builder(root):
 def verify(root):
     m,out=expected(root)
     en=english_builder(root)
-    wanted=set(source_files(m))|set(out)|set(MAINTENANCE)|{'en/'+p for p in en['paths'](root)}
+    wanted=set(source_files(m))|set(out)|set(MAINTENANCE)|set(INSTALL)|{'en/'+p for p in en['paths'](root)}
     actual={str(p.relative_to(root)) for p in root.rglob('*') if p.is_file() and '.git' not in p.relative_to(root).parts and '__pycache__' not in p.parts}
     if actual!=wanted:raise ValueError('File inventory mismatch: '+str(sorted(actual^wanted)))
     for rel,data in out.items():
@@ -197,6 +199,7 @@ def verify(root):
                 if target and not target.is_file():raise ValueError('Broken local link in '+rel+': '+match[1])
                 if (rel.startswith('packs/') or rel.startswith('en/packs/')) and target:raise ValueError('Pack has external file dependency: '+rel+': '+match[1])
     en['verify'](root)
+    runpy.run_path(str(root/'scripts/build-claude-edition.py'))['verify'](root,m)
     return m,out
 
 def generate(root):
@@ -218,7 +221,7 @@ def package(root,destination):
     if destination.is_relative_to(root.resolve()):raise ValueError('Output directory must be outside the source repository')
     destination.mkdir(parents=True,exist_ok=True)
     en=english_builder(root);em,_=en['verify'](root);english_paths=en['paths'](root)
-    content=sorted(set(source_files(m))|set(out)|{'en/'+p for p in english_paths});source=sorted(set(content)|set(MAINTENANCE))
+    content=sorted(set(source_files(m))|set(out)|{'en/'+p for p in english_paths});source=sorted(set(content)|set(MAINTENANCE)|set(INSTALL))
     name='ThinkWithBlack-bilingual-'+em['version']
     receipt={'version':m['version'],'bundleVersion':em['version'],'entryCount':len(m['entries']),'files':{p:sha((root/p).read_bytes()) for p in content},'artifacts':{}}
     for suffix,paths in [('.zip',content),('-source.zip',source)]:
@@ -227,6 +230,9 @@ def package(root,destination):
     target=destination/('ThinkWithBlack-free-en-'+em['version']+'.zip')
     zip_bytes(root/'en',english_paths,target)
     receipt['artifacts'][target.name]={'sha256':sha(target.read_bytes()),'fileCount':len(english_paths),'language':'en','version':em['version']}
+    claude=runpy.run_path(str(root/'scripts/build-claude-edition.py'))
+    claude_name,claude_receipt=claude['package'](root,destination,m,content)
+    receipt['artifacts'][claude_name]=claude_receipt
     receipt['englishVersion']=em['version']
     (destination/(name+'-receipt.json')).write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     return receipt
