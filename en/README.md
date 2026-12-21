@@ -6,7 +6,7 @@ English · [繁體中文](https://github.com/backtrue/thinkwithblack-skill/blob/
 
 **Running a business on your own or with a few people, and stuck on marketing? You can't find customers, your ads cost money but bring no orders, or you just don't know what to do next. Tell an AI what's going on and give it the material you already have, and these free methods will help you work out what to do first and get it done**
 
-365 free marketing methods + 7 supplemental tools
+365 free marketing methods + 9 supplemental tools
 
 **[Download the full materials package](https://github.com/backtrue/thinkwithblack-skill/releases/latest)** · [Start your first conversation with your problem](#start-your-first-task-in-three-steps)
 
@@ -30,7 +30,7 @@ If you could first figure out which problem you're stuck on and what the first s
 
 ## Who these 365 methods are for
 
-**ThinkWithBlack Skills** is for people whose product or service is ready but who still have to handle the marketing themselves. It contains 365 free marketing methods and 7 supplemental tools, covering everything from finding customers and writing copy to running ads, managing social media, and bringing customers back, all organized in one [index](INDEX.md). Each method tells the AI what information to read, what to produce, and how to check the result
+**ThinkWithBlack Skills** is for people whose product or service is ready but who still have to handle the marketing themselves. It contains 365 free marketing methods and 9 supplemental tools, covering everything from finding customers and writing copy to running ads, managing social media, and bringing customers back, all organized in one [index](INDEX.md). Each method tells the AI what information to read, what to produce, and how to check the result
 
 You may have already asked an AI how to market your business and gotten a long list of suggestions. Every item sounds reasonable, but you don't know which one to do first. There's no shortage of marketing articles and courses online either, but they use someone else's example, and that may not fit your shop or your budget. Hiring a freelancer or agency can get the work done, but you may not understand why they recommend what they do, and the next time a new problem comes up, you have to go looking for help again. With these methods, the AI first finds the one method in the index that matches the problem in front of you, reads your information the way that method describes, explains why it recommends doing that step first, and then helps you do it
 
@@ -120,12 +120,12 @@ These roles, specialties, and teaching records are listed on the [Shumai Institu
 
 After downloading the free package, you can start by describing the problem you're stuck on, for example “I don't have any customers, and I don't know where to start.” The quick-start guide walks you through uploading the index, your information, and a method pack so you can start with one task right in front of you
 
-Current English edition `2026.11.28-en.1`, based on Chinese version `2026.11.28-free.1`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 7 supplemental tools:
+Current English edition `2026.12.11-en.1`, based on Chinese version `2026.12.11-free.1`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 9 supplemental tools:
 
 | What is in the download | What you can do with it |
 |---|---|
 | [Method index INDEX.md](INDEX.md) | Give it to the AI to match your problem to the method you need today |
-| `packs/` | 365 complete core methods and 7 supplemental tools; upload the specific pack the AI selects |
+| `packs/` | 365 complete core methods and 9 supplemental tools; upload the specific pack the AI selects |
 | [Quick-start guide START_HERE.md](START_HERE.md) | Check how to run your first task, ask follow-ups, switch topics, and handle attachments |
 | [Practice data examples/](examples/README.md) | Practice with fictional data for product facts, costs, repeat purchases, and membership rules |
 | [Brand context template](context/MARKETING_CONTEXT.template.md) | Keep reusable background information for a brand you work on regularly |
@@ -244,21 +244,23 @@ The public scope is managed by [free-content.json](free-content.json); see [RELE
 
 ## Recently added Skills and method updates
 
-Updated: 2026-11-28. The current English edition is `2026.11.28-en.1`, based on Chinese version `2026.11.28-free.1`, containing **365 core methods and 7 supplemental tools**; see [catalog.json](catalog.json) for the complete list
+Updated: 2026-12-21. The current English edition is `2026.12.11-en.1`, based on Chinese version `2026.12.11-free.1`, containing **365 core methods and 9 supplemental tools**; see [catalog.json](catalog.json) for the complete list
 
-When you already have an article, an ad image, or an operating question to investigate, pick the matching supplemental tool below and upload your draft, image, or report with the method pack. Six of these tools were added after October 25, and the existing Traditional Chinese editing tool was updated over the same period
+When you already have an article, an ad image, or an operating question to investigate, pick the matching supplemental tool below and upload your draft, image, or report with the method pack. Eight of these tools were added after October 25, and the existing Traditional Chinese editing tool was updated over the same period
 
 | Added or updated | Supplemental Skill | Work you can complete |
 |---|---|---|
 | Added 11/1 | [Ad creative resizing](packs/resize-ad-creatives.md) | Adapt ad images into 1:1, 4:5, and 9:16, rearrange product and text elements, check Stories and Reels safe zones, and deliver final graphics alongside check images |
 | Added 11/2 | [Article to multiple social platforms](packs/article-to-social-posts.md) | Turn an existing article into Facebook, Threads, and Instagram posts in Traditional Chinese plus X and LinkedIn posts in English, arranging content, links, and paragraph breaks by platform |
 | Added 11/2 | [Natural English writing and editing](packs/speak-human-en.md) | Improve the structure and voice of English articles, posts, or translations while preserving the author's point of view, numbers, sources, and strength of evidence |
+| Added 12/21 | [Japanese editing](packs/japanese-humanizer.md) | Rewrite stiff Japanese while keeping the original meaning, figures and conditions |
+| Added 12/21 | [Japanese copy review](packs/humanize-ja.md) | Check claims, tone and evidence using the ThinkWithBlack supplemental edition |
 | Added 11/2 | [Black Meta ad setup](packs/black-meta-ad-setting.md) | Follow an eight-step workflow to verify the brief, account, creatives, safe zones, audiences, and placements, then complete upload, read-back verification, and authorized activation |
 | Added 11/18 | [Problem understanding and action planning](packs/understand-problem-to-action.md) | Verify data from the original question and connect component changes to business impact, concrete actions, and acceptance criteria |
 | Added 11/28 | [Google Search Ranking Audit](packs/audit-google-search-ranking.md) | Review specified pages or drafts using Google guidance, with evidence, revisions and acceptance criteria; English source |
 | Existing tool, updated 11/8 | [Traditional Chinese writing and editing](packs/speak-human-tw.md) | Preserve the author's tone, background, and explanations while adjusting wording, paragraphs, and rhythm to state facts, conditions, and actions in direct, affirmative prose |
 
-After downloading the package, upload the linked `packs/*.md` file alongside your material for the task. Supplemental packs retain their source languages: English for `speak-human-en` and `audit-google-search-ranking`, and Traditional Chinese for the other five tools. Image production pairs with an available image-editing tool, and account operations use an authorized connection. New Meta ads are saved in a paused state first, with activation and budget adjustments carried out according to your authorization for the task
+After downloading the package, upload the linked `packs/*.md` file alongside your material for the task. Supplemental packs retain their source languages: English for `speak-human-en` and `audit-google-search-ranking`, Japanese for `japanese-humanizer` and `humanize-ja`, and Traditional Chinese for the other five tools. Image production pairs with an available image-editing tool, and account operations use an authorized connection. New Meta ads are saved in a paused state first, with activation and budget adjustments carried out according to your authorization for the task
 
 **Added 11/28: Google Search quality and eligibility audit**
 
