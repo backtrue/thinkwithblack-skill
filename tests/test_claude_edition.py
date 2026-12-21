@@ -44,7 +44,9 @@ class ClaudeEditionTests(unittest.TestCase):
             self.assertEqual((self.skill / 'resources' / rel).read_bytes(),
                              (ROOT / rel).read_bytes(), rel)
         artifact = self.receipt['artifacts'][self.name]
-        self.assertEqual((artifact['methodCount'], artifact['supplementCount']), (365, 7))
+        self.assertEqual((artifact['methodCount'], artifact['supplementCount']), (365, 9)
+        for skill in ('japanese-humanizer', 'humanize-ja'):
+            self.assertIn(f'packs/{skill}.md', actual))
         self.assertLess(artifact['uncompressedBytes'], 30_000_000)
         self.assertEqual(artifact['language'], 'zh-TW')
 
