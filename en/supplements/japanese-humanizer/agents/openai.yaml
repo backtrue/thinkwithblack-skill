@@ -1,5 +1,0 @@
-interface:
-  display_name: "日本語ヒューマナイザー"
-  short_description: "AI文や翻訳調の日本語を、意味を保って自然に整えます。"
-  brand_color: "#C2410C"
-  default_prompt: "$japanese-humanizer を使って、このAI文や翻訳調の日本語を、意味を保ったまま、出自判定や検出回避には使わず自然な文体に整えてください。"
