@@ -4134,6 +4134,65 @@
       ],
       "pack": "packs/audit-google-search-ranking.md",
       "language": "en"
+    },
+    {
+      "id": "humanize-ja",
+      "name": "日文審稿與行銷文案檢查",
+      "description": "### 0. 原稿・根拠・用途の確認",
+      "source": "supplements/humanize-ja/SKILL.md",
+      "references": [
+        "supplements/humanize-ja/LICENSE",
+        "supplements/humanize-ja/REFERENCES.md",
+        "supplements/humanize-ja/THIRD_PARTY_NOTICES.md",
+        "supplements/humanize-ja/references/adversarial-review.md",
+        "supplements/humanize-ja/references/anti-patterns-ja.md",
+        "supplements/humanize-ja/references/brand-voice-campaign-ja.md",
+        "supplements/humanize-ja/references/channels-ja.md",
+        "supplements/humanize-ja/references/content-value-eleven.md",
+        "supplements/humanize-ja/references/founder-structures.md",
+        "supplements/humanize-ja/references/founder-trust-audit.md",
+        "supplements/humanize-ja/references/japanese-style-and-keigo.md",
+        "supplements/humanize-ja/references/jp-ad-copy.md",
+        "supplements/humanize-ja/references/jp-beauty-claim-scope.md",
+        "supplements/humanize-ja/references/jp-business-email.md",
+        "supplements/humanize-ja/references/jp-claims-compliance.md",
+        "supplements/humanize-ja/references/jp-marketing-copy.md",
+        "supplements/humanize-ja/references/localization-ja.md",
+        "supplements/humanize-ja/references/paired-benchmark-protocol.md",
+        "supplements/humanize-ja/references/pattern-audit.md",
+        "supplements/humanize-ja/references/review-matrix.md",
+        "supplements/humanize-ja/references/scorecard.md",
+        "supplements/humanize-ja/references/truth-gate.md",
+        "supplements/humanize-ja/references/upstream-crosswalk.md",
+        "supplements/humanize-ja/research/JP_STYLE_BENCHMARK.md",
+        "supplements/humanize-ja/research/UPSTREAM_COMPARISON.md",
+        "supplements/humanize-ja/scripts/campaign_audit_v12.py",
+        "supplements/humanize-ja/scripts/claim_guard.py",
+        "supplements/humanize-ja/scripts/copy_risk_audit.py",
+        "supplements/humanize-ja/scripts/diagnose.py",
+        "supplements/humanize-ja/assets/context-contract.json",
+        "supplements/humanize-ja/assets/check-context.py"
+      ],
+      "pack": "packs/humanize-ja.md",
+      "language": "ja"
+    },
+    {
+      "id": "japanese-humanizer",
+      "name": "日文去 AI 味與自然改寫",
+      "description": "AI文や翻訳調の文章を、意味を変えずに自然な文体へ整えよ。平板な構成、過剰に整った箇条書き、冗長表現、抽象的な結論、係り受けの悪さを直す。文章の出自判定には使わない。",
+      "source": "supplements/japanese-humanizer/SKILL.md",
+      "references": [
+        "supplements/japanese-humanizer/references/content-value-eleven.md",
+        "supplements/japanese-humanizer/references/evidence.md",
+        "supplements/japanese-humanizer/references/quick-rules.md",
+        "supplements/japanese-humanizer/references/revision-playbook.md",
+        "supplements/japanese-humanizer/references/taxonomy.md",
+        "supplements/japanese-humanizer/scripts/profile-japanese-text.mjs",
+        "supplements/japanese-humanizer/assets/context-contract.json",
+        "supplements/japanese-humanizer/assets/check-context.py"
+      ],
+      "pack": "packs/japanese-humanizer.md",
+      "language": "ja"
     }
   ]
 }

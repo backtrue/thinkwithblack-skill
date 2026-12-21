@@ -133,6 +133,8 @@ Each method pack includes the shared rules, complete method, required references
         for entry in manifest['supplements']:
             if entry['id'] == 'article-to-social-posts':
                 index+=f'- [{entry["id"]}: Article to five social platforms]({entry["pack"]}) — platform-specific copy, language editing and publication formatting; Traditional Chinese source\n'
+            elif entry['language'] == 'ja':
+                index+=f'- [{entry["id"]}]({entry["pack"]}) — Japanese editing and review (Japanese source)\n'
             elif entry['id'] == 'speak-human-en':
                 index+=f'- [{entry["id"]}: Natural English writing and editing]({entry["pack"]}) — preserve facts, evidence and author voice; English source\n'
             elif entry['id'] == 'black-meta-ad-setting':

@@ -390,3 +390,5 @@ Each method pack includes the shared rules, complete method, required references
 - [black-meta-ad-setting: Black Meta ad setup](packs/black-meta-ad-setting.md) — campaign planning, creative sizes, Safe Zone checks, placement setup, upload verification and authorized activation; Traditional Chinese source
 - [understand-problem-to-action: Traditional Chinese review helper](packs/understand-problem-to-action.md) — includes the original-language review workflow and supporting references
 - [audit-google-search-ranking: Google Search Ranking Audit](packs/audit-google-search-ranking.md) — evidence-backed checks, revisions and acceptance criteria for Google Search; English source
+- [humanize-ja](packs/humanize-ja.md) — Japanese editing and review (Japanese source)
+- [japanese-humanizer](packs/japanese-humanizer.md) — Japanese editing and review (Japanese source)

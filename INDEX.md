@@ -389,3 +389,5 @@
 - [Black 專屬 Meta 廣告投放流程](packs/black-meta-ad-setting.md)：企劃、素材、安全區、版位、上稿與驗收的八步流程
 - [問題理解與行動推導](packs/understand-problem-to-action.md)：從決策目的查證資料，串起組成變化、商業影響、行動與驗收條件
 - [Google Search Ranking Audit](packs/audit-google-search-ranking.md)：Audit Google Search eligibility, content quality, page experience, spam policies and AI search eligibility with evidence and acceptance criteria
+- [日文審稿與行銷文案檢查](packs/humanize-ja.md)：### 0. 原稿・根拠・用途の確認
+- [日文去 AI 味與自然改寫](packs/japanese-humanizer.md)：AI文や翻訳調の文章を、意味を変えずに自然な文体へ整えよ。平板な構成、過剰に整った箇条書き、冗長表現、抽象的な結論、係り受けの悪さを直す。文章の出自判定には使わない。

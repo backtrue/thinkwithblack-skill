@@ -1,0 +1,112 @@
+{
+  "skill_id": "references/lecture-skills/japanese-humanizer/SKILL.md",
+  "source_sha256": "2eac4dc899b888dde7fa2fa8cd74d9ad7a40e6d8d46b885bca32703ac550cb09",
+  "role": "unneeded",
+  "stages": {
+    "execute": {
+      "requires": {
+        "all": [
+          {
+            "field": "task.source_copy",
+            "label": "\u65e5\u6587\u539f\u7a3f\u8207\u7528\u9014",
+            "location": "task",
+            "states": [
+              "source_stated",
+              "user_confirmed",
+              "data_supported"
+            ],
+            "value_types": [
+              "text",
+              "texts",
+              "references"
+            ],
+            "scope": [],
+            "min_count": 1,
+            "source_line": 23,
+            "source_excerpt": "AI\u6587\u3084\u7ffb\u8a33\u8abf\u306e\u6587\u7ae0\u3092\u3001\u610f\u5473\u3092\u5909\u3048\u305a\u306b\u81ea\u7136\u306a\u6587\u4f53\u3078\u6574\u3048\u3088\u3002\u5e73\u677f\u306a\u69cb\u6210\u3001\u904e\u5270\u306b\u6574\u3063\u305f\u7b87\u6761\u66f8\u304d\u3001\u5197\u9577\u8868\u73fe\u3001\u62bd\u8c61\u7684\u306a\u7d50\u8ad6\u3001\u4fc2\u308a\u53d7\u3051\u306e\u60aa\u3055\u3092\u76f4\u3059\u3002\u6587\u7ae0\u306e\u51fa\u81ea\u5224\u5b9a\u306b\u306f\u4f7f\u308f\u306a\u3044\u3002",
+            "missing_action": "collect_authorized_source",
+            "preparation": null,
+            "condition": null
+          }
+        ]
+      },
+      "delivery": true,
+      "allowed_output": "\u4f9d\u539f\u65b9\u6cd5\u5b8c\u6210\u6307\u5b9a\u8a9e\u8a00\u3001\u683c\u5f0f\u8207\u4fdd\u771f\u6838\u5c0d\u7684\u6210\u54c1"
+    }
+  },
+  "writeback": [],
+  "invalidation": {
+    "fields": [],
+    "dependents": "\u4f86\u6e90\u8207\u683c\u5f0f\u6539\u8b8a\u6642\u91cd\u65b0\u6838\u5c0d\u6587\u6848"
+  },
+  "social_evidence": {
+    "schema_version": 1,
+    "applies_to": "social_evidence_only",
+    "account_confirmation_required": true,
+    "content_review_required": true,
+    "source_revision_required": true,
+    "founder_and_brand_separate": true,
+    "provider_persona_inference_state": "hypothesis",
+    "company_identity_from_social": false,
+    "missing_action": "discover_confirm_collect_review_sources",
+    "raw_content": "read_selected_evidence_on_demand",
+    "workflow": [
+      "discover_accounts_and_preview",
+      "confirm_account_relationship_and_usage",
+      "collect_relevant_original_content",
+      "show_extracted_fields_with_sources",
+      "confirm_selected_facts_then_writeback"
+    ],
+    "snapshot_fields": {
+      "source_accounts": [
+        "id",
+        "platform",
+        "url",
+        "platform_id (optional)",
+        "revision",
+        "status=confirmed",
+        "relationship",
+        "usage",
+        "confirmation",
+        "confirmed_identity_sha256"
+      ],
+      "source_reviews": [
+        "id",
+        "status=approved",
+        "source_revisions",
+        "confirmation",
+        "evidence_sha256"
+      ],
+      "evidence.social": [
+        "source_id",
+        "collection_id",
+        "platform",
+        "platform_content_id",
+        "content_kind",
+        "source_revision",
+        "coverage",
+        "review_id"
+      ]
+    },
+    "identity_digest": "sha256 of canonical JSON {platform,identity:platform_id or url}",
+    "confirmation_evidence": "Original conversation or approved_document excerpt, source, retrieved_at, brand scope and sha256 of the excerpt",
+    "coverage_requirements": {
+      "metadata_only": "video_description",
+      "transcript": "transcript with language, origin and start/end timecodes",
+      "audiovisual": "audiovisual_analysis with reader, audio/visual modes, timecodes and receipt",
+      "video_body": [
+        "transcript",
+        "audiovisual"
+      ]
+    },
+    "search_candidates": "Host searches and reads original discovery evidence, then calls brand_sources_add; candidate still needs user confirmation",
+    "review_evidence_digest": "sha256 of the approved full evidence JSON with recursively sorted object keys; task evidence must match the approved digest",
+    "policy_sha256": "0d459af1d6903ed822d51764268ae42d85ce5c452b03093b7d84f4b42fe29a69",
+    "field_requirements": []
+  },
+  "schema_version": 1,
+  "method_sha256": "2eac4dc899b888dde7fa2fa8cd74d9ad7a40e6d8d46b885bca32703ac550cb09",
+  "method_path": "supplements/japanese-humanizer/SKILL.md",
+  "source_language": "ja",
+  "source_note": "Source excerpts preserve the reviewed method language; structured checks are shared across editions."
+}
