@@ -120,7 +120,7 @@ These roles, specialties, and teaching records are listed on the [Shumai Institu
 
 After downloading the free package, you can start by describing the problem you're stuck on, for example “I don't have any customers, and I don't know where to start.” The quick-start guide walks you through uploading the index, your information, and a method pack so you can start with one task right in front of you
 
-Current English edition `2026.12.11-en.1`, based on Chinese version `2026.12.11-free.1`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 9 supplemental tools:
+Current English edition `2026.12.21-en.1`, based on Chinese version `2026.12.21-free.1`, is available alongside the Chinese edition under the [MIT License](LICENSE), including 365 core methods and 9 supplemental tools:
 
 | What is in the download | What you can do with it |
 |---|---|
@@ -244,7 +244,7 @@ The public scope is managed by [free-content.json](free-content.json); see [RELE
 
 ## Recently added Skills and method updates
 
-Updated: 2026-12-21. The current English edition is `2026.12.11-en.1`, based on Chinese version `2026.12.11-free.1`, containing **365 core methods and 9 supplemental tools**; see [catalog.json](catalog.json) for the complete list
+Updated: 2026-12-21. The current English edition is `2026.12.21-en.1`, based on Chinese version `2026.12.21-free.1`, containing **365 core methods and 9 supplemental tools**; see [catalog.json](catalog.json) for the complete list
 
 When you already have an article, an ad image, or an operating question to investigate, pick the matching supplemental tool below and upload your draft, image, or report with the method pack. Eight of these tools were added after October 25, and the existing Traditional Chinese editing tool was updated over the same period
 
